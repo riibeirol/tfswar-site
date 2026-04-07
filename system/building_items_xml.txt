@@ -1,0 +1,219 @@
+<!-- ============================================================ -->
+<!-- === SURVIVAL BUILDING SYSTEM — Placeable Building Items === -->
+<!-- === ID Range: 52000 - 52031                             === -->
+<!-- === Cole este bloco no final de items.xml, antes de </items> -->
+<!-- ============================================================ -->
+
+<!-- === PAREDES === -->
+<item id="52000" name="survival wall tier 0">
+    <attribute key="description" value="Parede de Palha/Barro — Tier 0 | HP: 500"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="blockSolid" value="1"/>
+    <attribute key="blockProjectile" value="1"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52001" name="survival wall tier 1">
+    <attribute key="description" value="Parede de Madeira — Tier 1 | HP: 2000"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="blockSolid" value="1"/>
+    <attribute key="blockProjectile" value="1"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52002" name="survival wall tier 2">
+    <attribute key="description" value="Parede de Pedra — Tier 2 | HP: 8000"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="blockSolid" value="1"/>
+    <attribute key="blockProjectile" value="1"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52003" name="survival wall tier 3">
+    <attribute key="description" value="Parede de Metal — Tier 3 | HP: 25000"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="blockSolid" value="1"/>
+    <attribute key="blockProjectile" value="1"/>
+    <attribute key="weight" value="0"/>
+</item>
+
+<!-- === PORTAS === -->
+<item id="52004" name="survival door tier 0">
+    <attribute key="description" value="Porta de Palha — Tier 0 | HP: 200"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="blockSolid" value="1"/>
+    <attribute key="blockPathFind" value="1"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52005" name="survival door tier 1">
+    <attribute key="description" value="Porta de Madeira — Tier 1 | HP: 800"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="blockSolid" value="1"/>
+    <attribute key="blockPathFind" value="1"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52006" name="survival door tier 2">
+    <attribute key="description" value="Porta de Pedra — Tier 2 | HP: 3200"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="blockSolid" value="1"/>
+    <attribute key="blockPathFind" value="1"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52007" name="survival door tier 3">
+    <attribute key="description" value="Porta de Metal — Tier 3 | HP: 10000"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="blockSolid" value="1"/>
+    <attribute key="blockPathFind" value="1"/>
+    <attribute key="weight" value="0"/>
+</item>
+
+<!-- === JANELAS === -->
+<item id="52008" name="survival window tier 0">
+    <attribute key="description" value="Janela de Palha — Tier 0 | HP: 300"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="blockSolid" value="1"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52009" name="survival window tier 1">
+    <attribute key="description" value="Janela de Madeira — Tier 1 | HP: 1200"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="blockSolid" value="1"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52010" name="survival window tier 2">
+    <attribute key="description" value="Janela de Pedra — Tier 2 | HP: 4800"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="blockSolid" value="1"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52011" name="survival window tier 3">
+    <attribute key="description" value="Janela de Metal — Tier 3 | HP: 15000"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="blockSolid" value="1"/>
+    <attribute key="weight" value="0"/>
+</item>
+
+<!-- === ESCADAS === -->
+<item id="52012" name="survival stairs tier 0">
+    <attribute key="description" value="Escada de Palha — Tier 0 | HP: 400"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="floorchange" value="up"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52013" name="survival stairs tier 1">
+    <attribute key="description" value="Escada de Madeira — Tier 1 | HP: 1600"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="floorchange" value="up"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52014" name="survival stairs tier 2">
+    <attribute key="description" value="Escada de Pedra — Tier 2 | HP: 6400"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="floorchange" value="up"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52015" name="survival stairs tier 3">
+    <attribute key="description" value="Escada de Metal — Tier 3 | HP: 20000"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="floorchange" value="up"/>
+    <attribute key="weight" value="0"/>
+</item>
+
+<!-- === PISOS === -->
+<item id="52016" name="survival floor tier 0">
+    <attribute key="description" value="Piso de Palha — Tier 0"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52017" name="survival floor tier 1">
+    <attribute key="description" value="Piso de Madeira — Tier 1"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52018" name="survival floor tier 2">
+    <attribute key="description" value="Piso de Pedra — Tier 2"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52019" name="survival floor tier 3">
+    <attribute key="description" value="Piso de Metal — Tier 3"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="weight" value="0"/>
+</item>
+
+<!-- === BANCADAS === -->
+<item id="52020" name="survival workbench tier 0">
+    <attribute key="description" value="Bancada de Palha — Tier 0"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52021" name="survival workbench tier 1">
+    <attribute key="description" value="Bancada de Madeira — Tier 1"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52022" name="survival workbench tier 2">
+    <attribute key="description" value="Bancada de Pedra — Tier 2"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52023" name="survival workbench tier 3">
+    <attribute key="description" value="Bancada de Metal — Tier 3"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="weight" value="0"/>
+</item>
+
+<!-- === TOCHAS === -->
+<item id="52024" name="survival torch tier 0">
+    <attribute key="description" value="Tocha de Palha — Tier 0"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="lightLevel" value="7"/>
+    <attribute key="lightColor" value="206"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52025" name="survival torch tier 1">
+    <attribute key="description" value="Tocha de Madeira — Tier 1"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="lightLevel" value="7"/>
+    <attribute key="lightColor" value="206"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52026" name="survival torch tier 2">
+    <attribute key="description" value="Tocha de Pedra — Tier 2"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="lightLevel" value="7"/>
+    <attribute key="lightColor" value="206"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52027" name="survival torch tier 3">
+    <attribute key="description" value="Tocha de Metal — Tier 3"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="lightLevel" value="7"/>
+    <attribute key="lightColor" value="206"/>
+    <attribute key="weight" value="0"/>
+</item>
+
+<!-- === BAÚS === -->
+<item id="52028" name="survival chest tier 0">
+    <attribute key="description" value="Baú de Palha — Tier 0 | Slots: 10"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="containerSize" value="10"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52029" name="survival chest tier 1">
+    <attribute key="description" value="Baú de Madeira — Tier 1 | Slots: 20"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="containerSize" value="20"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52030" name="survival chest tier 2">
+    <attribute key="description" value="Baú de Pedra — Tier 2 | Slots: 30"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="containerSize" value="30"/>
+    <attribute key="weight" value="0"/>
+</item>
+<item id="52031" name="survival chest tier 3">
+    <attribute key="description" value="Baú de Metal — Tier 3 | Slots: 40"/>
+    <attribute key="primarytype" value="constructions"/>
+    <attribute key="containerSize" value="40"/>
+    <attribute key="weight" value="0"/>
+</item>
+
+<!-- === FIM DO BUILDING SYSTEM === -->

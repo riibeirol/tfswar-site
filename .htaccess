@@ -1,0 +1,11 @@
+# Bloquear acesso ao .git e arquivos sensíveis
+RedirectMatch 404 /\.git
+<FilesMatch "\.(lua|sql|sh|env|log|bak|old|tmp)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php?p=$1 [L,QSA]

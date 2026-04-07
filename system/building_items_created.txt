@@ -1,0 +1,53 @@
+=== ITENS DE CONSTRUÇÃO COLOCÁVEIS — TIBIA SURVIVAL ===
+
+Gerado em: 2026-03-24
+Highest ID existente em items.xml: 51308
+ID Range reservado: 52000 - 52031
+
+--- PAREDES ---
+52000 | Parede de Palha (Tier 0) | HP: 500 | Sprite ref: 10182 rush wood
+52001 | Parede de Madeira (Tier 1) | HP: 2000 | Sprite ref: 11316 wooden floor → NOTA: usar 10182 rush wood (madeira)
+52002 | Parede de Pedra (Tier 2) | HP: 8000 | Sprite ref: 10744 stone wall
+52003 | Parede de Metal (Tier 3) | HP: 25000 | Sprite ref: 10746 stone wall
+
+--- PORTAS ---
+52004 | Porta de Palha (Tier 0) | HP: 200 | Sprite ref: 11136 closed door
+52005 | Porta de Madeira (Tier 1) | HP: 800 | Sprite ref: 11141 closed door
+52006 | Porta de Pedra (Tier 2) | HP: 3200 | Sprite ref: 11137 closed door
+52007 | Porta de Metal (Tier 3) | HP: 10000 | Sprite ref: 11143 closed door
+
+--- JANELAS ---
+52008 | Janela de Palha (Tier 0) | HP: 300 | Sprite ref: 17901 small window
+52009 | Janela de Madeira (Tier 1) | HP: 1200 | Sprite ref: 10992 window
+52010 | Janela de Pedra (Tier 2) | HP: 4800 | Sprite ref: 17900 window
+52011 | Janela de Metal (Tier 3) | HP: 15000 | Sprite ref: 17902 window
+
+--- ESCADAS ---
+52012 | Escada de Palha (Tier 0) | HP: 400 | Sprite ref: 17230 wooden ladder
+52013 | Escada de Madeira (Tier 1) | HP: 1600 | Sprite ref: 11707 hand made stairs
+52014 | Escada de Pedra (Tier 2) | HP: 6400 | Sprite ref: 10206 stone stairs
+52015 | Escada de Metal (Tier 3) | HP: 20000 | Sprite ref: 15718 stairs
+
+--- PISOS ---
+52016 | Piso de Palha (Tier 0) | Sprite ref: 10480 dirt floor
+52017 | Piso de Madeira (Tier 1) | Sprite ref: 11316 wooden floor
+52018 | Piso de Pedra (Tier 2) | Sprite ref: 10986 marble floor
+52019 | Piso de Metal (Tier 3) | Sprite ref: 10991 marble floor
+
+--- BANCADAS ---
+52020 | Bancada de Palha (Tier 0) | Sprite ref: 35163 workbench
+52021 | Bancada de Madeira (Tier 1) | Sprite ref: 35164 workbench
+52022 | Bancada de Pedra (Tier 2) | Sprite ref: 35165 workbench
+52023 | Bancada de Metal (Tier 3) | Sprite ref: 3458 anvil
+
+--- TOCHAS ---
+52024 | Tocha de Palha (Tier 0) | Sprite ref: 2001 unlit campfire
+52025 | Tocha de Madeira (Tier 1) | Sprite ref: 11048 torch
+52026 | Tocha de Pedra (Tier 2) | Sprite ref: 11050 torch
+52027 | Tocha de Metal (Tier 3) | Sprite ref: 19080 torch bearer
+
+--- BAÚS ---
+52028 | Baú de Palha (Tier 0) | Slots: 10 | Sprite ref: 116 crate
+52029 | Baú de Madeira (Tier 1) | Slots: 20 | Sprite ref: 2472 chest
+52030 | Baú de Pedra (Tier 2) | Slots: 30 | Sprite ref: 2480 chest
+52031 | Baú de Metal (Tier 3) | Slots: 40 | Sprite ref: 2482 chest

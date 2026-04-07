@@ -1,0 +1,165 @@
+======================================================================
+   CANDIDATOS A MATERIAIS DE CRAFTING — TIBIA SURVIVAL
+   Mapeamento automático a partir de items.xml (Canary)
+======================================================================
+
+=== CATEGORIA 1 — MADEIRA ===
+--- Tier 1 (Comum)  (269 descartados) ---
+ID     | Nome Original                           | Peso
+5901   | wood                                    | 5.00 oz
+33938  | roots                                   | 0.90 oz (aparece em múltiplas categorias)
+11515  | trollroot                               | 1.40 oz (aparece em múltiplas categorias)
+30337  | twig arms                               | 2.20 oz
+9114   | wooden ties                             | 5.00 oz
+
+--- Tier 2 (Intermediário)  (1 descartados) ---
+ID     | Nome Original                           | Peso
+3106   | old twig                                | 0.50 oz
+3635   | old rush wood                           | 0.00 oz
+17231  | wooden scaffolding                      | 0.00 oz
+31052  | wooden scaffolding                      | 0.00 oz
+31056  | wooden scaffolding                      | 0.00 oz
+
+--- Tier 3 (Raro) ---
+ID     | Nome Original                           | Peso
+27593  | deepworm spike roots                    | 0.70 oz (aparece em múltiplas categorias)
+11339  | unworked sacred wood                    | 10.00 oz
+  (poucos candidatos — pode precisar de item customizado)
+
+
+=== CATEGORIA 2 — MINÉRIO ===
+--- Tier 1 (Comum)  (111 descartados) ---
+ID     | Nome Original                           | Peso
+12600  | coal                                    | 5.00 oz
+5880   | iron ore                                | 2.00 oz
+21193  | metal jaw                               | 1.40 oz
+21198  | metal toe                               | 5.00 oz
+24978  | coal eyes                               | 6.50 oz
+
+--- Tier 2 (Intermediário)  (83 descartados) ---
+ID     | Nome Original                           | Peso
+43732  | silver moon coin                        | 2.80 oz
+32772  | silver hand mirror                      | 6.50 oz
+22074  | closed silvered trap                    | 22.00 oz
+43733  | silver foxmouse coin                    | 2.80 oz
+32725  | spectral silver nugget                  | 1.35 oz
+
+--- Tier 3 (Raro)  (2 descartados) ---
+ID     | Nome Original                           | Peso
+32724  | spectral gold nugget                    | 1.35 oz
+3040   | gold nugget                             | 0.80 oz
+27488  | gold nugget                             | 0.80 oz
+27444  | gold nuggets                            | 20.00 oz
+5888   | piece of hell steel                     | 5.00 oz
+
+
+=== CATEGORIA 3 — COURO E PELE ===
+--- Tier 1 (Comum)  (134 descartados) ---
+ID     | Nome Original                           | Peso
+10292  | silky fur                               | 1.14 oz (aparece em múltiplas categorias)
+10307  | thick fur                               | 1.25 oz
+34164  | fur shred                               | 5.00 oz
+903    | badger fur                              | 0.65 oz
+2595   | badger fur                              | 0.65 oz
+
+--- Tier 2 (Intermediário)  (13 descartados) ---
+ID     | Nome Original                           | Peso
+5883   | ape fur                                 | 1.20 oz
+10317  | werewolf fur                            | 1.12 oz
+5878   | minotaur leather                        | 0.40 oz
+5882   | red dragon scale                        | 0.90 oz
+5920   | green dragon scale                      | 0.80 oz
+
+--- Tier 3 (Raro)  (45 descartados) ---
+ID     | Nome Original                           | Peso
+9665   | wyrm scale                              | 1.80 oz
+27621  | huge shell                              | 3.20 oz
+5899   | turtle shell                            | 5.00 oz
+14077  | kollos shell                            | 4.59 oz
+14023  | Obujos' Shell                           | 2.80 oz
+
+
+=== CATEGORIA 4 — FIBRA E TECIDO ===
+--- Tier 1 (Comum)  (53 descartados) ---
+ID     | Nome Original                           | Peso
+3003   | rope                                    | 18.00 oz
+7884   | rope                                    | 18.00 oz
+7895   | rope                                    | 18.00 oz
+10319  | wool                                    | 1.18 oz
+31366  | rope                                    | 18.00 oz
+
+--- Tier 2 (Intermediário)  (8 descartados) ---
+ID     | Nome Original                           | Peso
+10292  | silky fur                               | 1.14 oz (aparece em múltiplas categorias)
+5879   | spider silk                             | 0.10 oz
+646    | elvenhair rope                          | 6.00 oz
+28566  | silken bookmark                         | 1.00 oz
+34258  | red silk flower                         | 3.00 oz (aparece em múltiplas categorias)
+
+--- Tier 3 (Raro) ---
+ID     | Nome Original                           | Peso
+  (nenhum candidato encontrado)
+  (poucos candidatos — pode precisar de item customizado)
+
+
+=== CATEGORIA 5 — PEDRA E MINERAL ===
+--- Tier 1 (Comum)  (290 descartados) ---
+ID     | Nome Original                           | Peso
+3735   | stone herb                              | 0.20 oz (aparece em múltiplas categorias)
+5809   | soul stone                              | 0.30 oz
+10278  | stone wing                              | 1.53 oz
+12806  | flintstone                              | 3.75 oz
+16137  | stone nose                              | 2.60 oz
+
+--- Tier 2 (Intermediário)  (67 descartados) ---
+ID     | Nome Original                           | Peso
+10986  | marble floor                            | 8.50 oz
+10989  | marble floor                            | 8.50 oz
+10991  | marble floor                            | 8.50 oz
+20888  | marble floor                            | 8.50 oz
+23720  | marble floor                            | 8.50 oz
+
+--- Tier 3 (Raro)  (196 descartados) ---
+ID     | Nome Original                           | Peso
+7290   | shard                                   | 19.00 oz
+9654   | war crystal                             | 1.45 oz
+9655   | gear crystal                            | 0.95 oz
+23521  | crystal bone                            | 12.00 oz
+16138  | crystalline spikes                      | 3.40 oz
+
+
+=== CATEGORIA 6 — MATERIAIS ALQUÍMICOS ===
+--- Tier 1 (Comum)  (393 descartados) ---
+ID     | Nome Original                           | Peso
+647    | seeds                                   | 0.50 oz
+8143   | gland                                   | 0.50 oz
+33938  | roots                                   | 0.90 oz (aparece em múltiplas categorias)
+12742  | yielowax                                | 4.75 oz
+3736   | star herb                               | 0.30 oz
+
+--- Tier 2 (Intermediário)  (9 descartados) ---
+ID     | Nome Original                           | Peso
+5905   | vampire dust                            | 1.00 oz
+5904   | magic sulphur                           | 1.00 oz
+11658  | draken sulphur                          | 0.68 oz
+39376  | sulphur powder                          | 1.00 oz
+10315  | sulphurous stone                        | 1.42 oz (aparece em múltiplas categorias)
+
+--- Tier 3 (Raro)  (31 descartados) ---
+ID     | Nome Original                           | Peso
+5526   | demon dust                              | 1.00 oz
+5527   | demon dust                              | 1.00 oz
+5906   | demon dust                              | 1.00 oz
+6068   | demon dust                              | 1.00 oz
+11680  | lizard essence                          | 1.50 oz
+
+
+=== RESUMO ===
+Total de candidatos por categoria:
+  - Madeira: 12 itens (Tier 1: 5, Tier 2: 5, Tier 3: 2)
+  - Minério: 15 itens (Tier 1: 5, Tier 2: 5, Tier 3: 5)
+  - Couro e Pele: 15 itens (Tier 1: 5, Tier 2: 5, Tier 3: 5)
+  - Fibra e Tecido: 10 itens (Tier 1: 5, Tier 2: 5, Tier 3: 0)
+  - Pedra e Mineral: 15 itens (Tier 1: 5, Tier 2: 5, Tier 3: 5)
+  - Materiais Alquímicos: 15 itens (Tier 1: 5, Tier 2: 5, Tier 3: 5)
+Total geral: 82 itens
